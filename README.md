@@ -62,12 +62,6 @@ Keep a separate copy of your original save before converting or uploading.
 - Add outfit previews for online-mode clothing. The catalogue has 4,127 entries, with no individual previews yet. An external clothing database is one option under evaluation.
 - Check whether a legacy Windows 7, 8 and 8.1 build is practical. Support for that version range is not yet confirmed.
 
-## Testing still to come
-
-- Collect community feedback on Windows 10 and console compatibility.
-- Check save loading and persistence in game, including the experimental PS4 layout.
-- Verify Trevor’s Dressy Shoes in game and update their provisional preview if needed.
-
 > **Beta** — Not all features have been tested. Features are intended to work, but some remain unverified. Use caution and keep a separate local copy of your original save before editing or converting it.
 
 <details>

@@ -72,5 +72,6 @@ Keep a separate copy of your original save before converting or uploading.
 - [![Nikan](images/credits/nikan.svg)](https://github.com/nikankad/GtaVEditor)
 - [![Lucas7yoshi](images/credits/lucas7yoshi.svg)](https://archive.l7y.media/)
 - [![ardax12](images/credits/ardax12.svg)](https://github.com/ardax12/xbox-cloud-save-downloader)
+- [![SPARR0S](images/credits/sparr0s.svg)](https://x.com/SPARR0S) — Inspiration for the custom save name feature.
 
 </details>
